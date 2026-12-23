@@ -1,6 +1,14 @@
 {
   "_posts": [
     {
+      "deadline": null,
+      "found": "2026-12-23",
+      "scope": "International",
+      "source": "Türkiye Scholarships",
+      "title": "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2027 Applicaiton Period",
+      "url": "https://turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128"
+    },
+    {
       "deadline": "31 January 2027",
       "found": "2026-11-27",
       "scope": "International",
@@ -17,7 +25,7 @@
       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-fellowships-information-for-candidates/"
     }
   ],
-  "_updated": "2026-12-22T14:44:40Z",
+  "_updated": "2026-12-23T14:33:16Z",
   "https://cscuk.fcdo.gov.uk/scholarships/": [
     "25109d4af8612e27",
     "2cbdbe20f07608c3",
@@ -69,6 +77,7 @@
     "c6facc43456b6e13",
     "cf3413a8ce8bad94",
     "e668a6505cff77ee",
+    "fbb13de3676c1406",
     "fdeaf05d6b717e91"
   ],
   "https://www.daad-ghana.org/en/category/call-for-application/": [
