@@ -2,6 +2,14 @@
   "_posts": [
     {
       "deadline": null,
+      "found": "2026-12-28",
+      "scope": "International",
+      "source": "Türkiye Scholarships",
+      "title": "Türkiye Scholarships 2025 Applications Are Closed!",
+      "url": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115"
+    },
+    {
+      "deadline": null,
       "found": "2026-12-23",
       "scope": "International",
       "source": "Türkiye Scholarships",
@@ -25,7 +33,7 @@
       "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-fellowships-information-for-candidates/"
     }
   ],
-  "_updated": "2026-12-27T14:08:20Z",
+  "_updated": "2026-12-28T17:25:41Z",
   "https://cscuk.fcdo.gov.uk/scholarships/": [
     "25109d4af8612e27",
     "2cbdbe20f07608c3",
@@ -74,6 +82,7 @@
     "6bb92b6c298a932f",
     "7db9eff081066168",
     "a3080f9a568e9f60",
+    "c056e24308938939",
     "c6facc43456b6e13",
     "cf3413a8ce8bad94",
     "e668a6505cff77ee",
